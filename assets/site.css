@@ -204,6 +204,7 @@ html:lang(zh) .page-heading h1, html:lang(zh) .detail-heading h1 { letter-spacin
 .bio-name { font-family: var(--serif); font-weight: 640; font-size: var(--size-item); }
 .bio-profile img { display: block; width: 100%; max-width: 17rem; height: auto; margin-top: .7rem; }
 .contact-section p { margin-top: .45rem; }
+.contact-emails { margin: .45rem 0 0; padding: 0; list-style: none; }
 .contact-section a { overflow-wrap: anywhere; }
 .prose { max-width: 66ch; font-size: var(--size-body); line-height: 1.88; }
 html:lang(zh) .prose { max-width: 37em; }
